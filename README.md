@@ -4,6 +4,10 @@ Coleção de demonstrações educacionais que representam problemas de software 
 
 > **Transparência:** estas são reimplementações independentes para portfólio, preparadas com auxílio de IA e dados fictícios. Não são os sistemas de produção nem contêm código, credenciais, políticas, dados ou infraestrutura de empregadores.
 
+## Visite o portfólio
+
+**[Abrir site e demonstrações interativas](https://diegosalzmann.github.io/portfolio-dev/)**
+
 ## Projetos
 
 | Projeto | O que demonstra | Tecnologias |

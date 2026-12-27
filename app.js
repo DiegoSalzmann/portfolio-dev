@@ -34,7 +34,7 @@ function mountSampling(){
  });
 }
 const views={calibration:mountCalibration,queues:mountQueues,sampling:mountSampling};
-document.querySelectorAll('nav button').forEach(btn=>btn.addEventListener('click',()=>{
- document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));views[btn.dataset.view]();
+document.querySelectorAll('.lab-nav button').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.lab-nav button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));views[btn.dataset.view]();
 }));
 mountCalibration();
