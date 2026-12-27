@@ -1,0 +1,1 @@
+document.getElementById('calc').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const [p,a,s,o]=['pending','agents','seconds','occupancy'].map(k=>Number(f.get(k)));const mins=Math.ceil(p*s/(a*(o/100)*60));document.getElementById('result').textContent=Number.isFinite(mins)?'Estimativa: '+mins+' minutos':'Revise os valores';});
